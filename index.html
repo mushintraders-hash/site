@@ -55,7 +55,7 @@ h1 span{display:block}
 .vr{width:1px;align-self:stretch;margin:4px 0;background:var(--rule)}
 .word{margin:0 0 6px;font-size:14px;font-weight:500;letter-spacing:.3em;color:var(--jade)}
 .def{font-family:Newsreader,Georgia,serif;font-style:italic;font-size:clamp(18px,1.5vw,22px);color:rgba(240,237,229,.86);margin:0}
-.pillars{font-family:Newsreader,Georgia,serif;font-size:clamp(19px,1.6vw,24px);color:var(--soft);margin:clamp(14px,1.8vw,24px) 0 0;word-spacing:.12em}
+.pillars{font-size:13px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:rgba(240,237,229,.66);margin:clamp(16px,2vw,26px) 0 0;text-shadow:0 1px 10px rgba(0,0,0,.6)}
 .label{font-size:15px;font-weight:600;letter-spacing:.3em;color:#8CCBAE;margin:0 0 16px;text-shadow:0 1px 10px rgba(0,0,0,.7)}
 .hint{font-family:Newsreader,Georgia,serif;font-style:italic;font-size:17px;color:rgba(240,237,229,.82);margin:0 0 18px;text-shadow:0 1px 10px rgba(0,0,0,.7)}
 .links-col{position:relative;isolation:isolate}
@@ -71,7 +71,7 @@ a.row:focus-visible{box-shadow:inset 0 0 0 2px var(--jade)}
 .row.todo{grid-template-columns:30px minmax(0,1fr) auto;color:var(--faint)}
 .row.todo svg{fill:var(--faint)}
 .row.todo .a{font-size:13px;color:var(--faint);white-space:nowrap}
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-top:1px solid var(--rule);padding-top:20px;padding-bottom:max(30px,env(safe-area-inset-bottom,0px));font-size:13px;letter-spacing:.08em;color:var(--soft)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-top:1px solid var(--rule);padding-top:20px;padding-bottom:max(30px,env(safe-area-inset-bottom,0px));font-size:14px;letter-spacing:.08em;color:rgba(240,237,229,.86);text-shadow:0 1px 10px rgba(0,0,0,.7)}
 .foot p{margin:0}
 .foot .draft{color:var(--faint);letter-spacing:0}
 @media(min-width:900px){
@@ -88,9 +88,10 @@ a.row:focus-visible{box-shadow:inset 0 0 0 2px var(--jade)}
   .mind-col{text-align:center}
   .mind{flex-direction:column;gap:10px}
   .mind .vr{display:none}
+  .pillars{font-size:12px;letter-spacing:.2em}
   .pillars::before{content:"";display:block;width:56px;height:2px;background:var(--jade);margin:0 auto 16px}
 }
-@media(max-width:420px){.tag{font-size:11.5px;letter-spacing:.18em}.row .p{font-size:21px}}
+@media(max-width:420px){.tag{font-size:11.5px;letter-spacing:.18em}.row .p{font-size:21px}.pillars{font-size:11.5px;letter-spacing:.16em}}
 @media(prefers-reduced-motion:reduce){.row,.row .a{transition:none}}
 </style>
 </head>
@@ -113,7 +114,6 @@ a.row:focus-visible{box-shadow:inset 0 0 0 2px var(--jade)}
       <section class="lead">
         <h1><span>Learn the markets.</span> <span>Own your decisions.</span></h1>
         <p class="subj">Strategies · Risk · Psychology</p>
-        <p class="desc">Exploring the markets, the craft and the mind of the trader.</p>
         <span class="dash" aria-hidden="true"></span>
       </section>
 
